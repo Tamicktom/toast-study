@@ -1,0 +1,11 @@
+.toast-container {
+    /* keep the toast container in the viewport */
+    position: fixed;
+    /* start from the top of the viewport */
+    left: 0;
+    top: 0;
+}
+
+.toast {
+    
+}
